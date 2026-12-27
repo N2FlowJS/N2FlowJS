@@ -1,0 +1,16 @@
+[submodule "nbase"]
+	path = nbase
+	url = https://github.com/N2FlowJS/nbase.git
+	branch = main
+[submodule "nflow"]
+	path = nflow
+	url = https://github.com/N2FlowJS/nflow.git
+	branch = main
+[submodule "brand"]
+	path = brand
+	url = https://github.com/N2FlowJS/brand.git
+	branch = main
+[submodule ".github"]
+	path = .github
+	url = https://github.com/N2FlowJS/.github.git
+	branch = main

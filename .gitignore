@@ -1,0 +1,6 @@
+build/
+dataset/
+.env
+.DS_Store
+*.tmp
+*.log
