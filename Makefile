@@ -1,4 +1,4 @@
-.PHONY: update status test-nbase test-nflow
+.PHONY: update status test-nbase test-nflow test-nhub
 
 update:
 	git submodule sync --recursive
@@ -18,3 +18,8 @@ test-nflow:
 	cmake -S nflow -B /tmp/nflow-ws -DCMAKE_BUILD_TYPE=Release
 	cmake --build /tmp/nflow-ws -j
 	ctest --test-dir /tmp/nflow-ws --output-on-failure
+
+test-nhub:
+	cmake -S nhub -B /tmp/nhub-ws -DCMAKE_BUILD_TYPE=Release
+	cmake --build /tmp/nhub-ws -j
+	ctest --test-dir /tmp/nhub-ws --output-on-failure

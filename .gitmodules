@@ -14,3 +14,11 @@
 	path = .github
 	url = https://github.com/N2FlowJS/.github.git
 	branch = main
+[submodule "nhub"]
+	path = nhub
+	url = https://github.com/N2FlowJS/nhub.git
+	branch = main
+[submodule "nui"]
+	path = nui
+	url = https://github.com/N2FlowJS/nui.git
+	branch = main
